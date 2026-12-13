@@ -5,49 +5,130 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Flex Piano Studio</title>
   <style>
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #050811; color: #e2e8f0; line-height: 1.65; padding: 24px 16px; }
-    main { max-width: 760px; margin: 0 auto; background: #0f172a; border: 1px solid #334155; border-radius: 14px; padding: 26px; }
-    h1 { margin-top: 0; color: #00f2fe; font-size: 24px; }
-    h2 { color: #38bdf8; font-size: 16px; margin-top: 22px; }
-    p, li { color: #cbd5e1; font-size: 14px; }
-    a { color: #00f2fe; }
-    .meta { font-size: 12.5px; color: #94a3b8; margin-bottom: 18px; }
+    :root {
+      --bg: #070b14;
+      --card: #0f172a;
+      --border: #1e293b;
+      --accent: #00f2fe;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 24px 22px;
+    }
+    h1 {
+      font-size: 24px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 16px;
+      color: var(--accent);
+      margin: 20px 0 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+    code {
+      background: #1e293b;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 13px;
+      color: #7dd3fc;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Privacy Policy — Flex Piano Studio</h1>
-    <div class="meta">Effective Date: December 12, 2026 &bull; Package ID: com.flexpianostudio.app &bull; Contact: flexpianostudio@gmail.com</div>
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>App:</strong> Flex Piano Studio &bull;
+      <strong>App ID:</strong> com.flexpianostudio.app &bull;
+      <strong>Effective Date:</strong> December 13, 2026
+    </div>
 
-    <p>Flex Piano Studio ("the App") is an offline-first Android piano and MIDI synthesizer application. This Privacy Policy explains what data is handled when you use the App.</p>
+    <h2>1. No Account &amp; Local-First Storage</h2>
+    <p>
+      <strong>Flex Piano Studio</strong> does not require account registration or login. We do not collect, access, or store your name, email address, microphone audio, camera, contacts, SMS, or precise GPS location. Your custom MIDI songs, recorded performances, theme preferences, and <strong>30-day rewarded ad unlock timers</strong> are stored locally on your device.
+    </p>
 
-    <h2>1. Information We Do Not Collect</h2>
-    <p>Flex Piano Studio does not require user accounts or registration. The developer does not collect your name, email address, phone number, microphone audio, camera feed, contacts, SMS, or precise GPS location.</p>
+    <h2>2. Advertising (Google AdMob &amp; UMP Consent)</h2>
+    <p>
+      The free version of Flex Piano Studio displays banner, interstitial, and optional rewarded video ads served by <strong>Google AdMob</strong>. Google and its advertising partners may automatically collect device identifiers (such as the Android Advertising ID), IP address, approximate location, and ad interaction diagnostics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+    </p>
+    <p>
+      Where required by law (such as in the EEA, UK, or Switzerland), Google's User Messaging Platform (UMP) requests your consent on first launch. You can review or update your consent choices anytime inside the app under <strong>Miscellaneous &rarr; Ad Privacy Settings</strong>, or reset/opt out of personalized ads in your Android device settings.
+    </p>
 
-    <h2>2. Local On-Device Storage</h2>
-    <p>Your custom MIDI songs, imported files, audio/video recordings, visual preferences, and 6-month rewarded unlock timers are stored strictly locally on your device. Recordings are only exported or shared when you explicitly initiate an export through your device's file system or share sheet. Physical USB-OTG or Bluetooth MIDI input is processed locally on your device and is never transmitted to our servers.</p>
+    <h2>3. In-App Purchases (Google Play Billing &amp; RevenueCat)</h2>
+    <p>
+      Pro Pass purchases (<strong>1-Year Prepaid Pass</strong> and <strong>Lifetime Pro Pass</strong>) are processed exclusively by <strong>Google Play Billing</strong> and validated via <strong>RevenueCat</strong> using anonymous app user identifiers and purchase receipts to unlock and restore your Pro Pass. We never see, process, or store your credit card, debit card, UPI, or banking details.
+    </p>
 
-    <h2>3. Advertising (Google AdMob &amp; User Consent)</h2>
-    <p>The free version of Flex Piano Studio displays banner, interstitial, and optional rewarded video ads through Google AdMob. Google and its advertising partners may automatically collect and process certain device and usage data—such as the Android Advertising ID, IP address, approximate location, device diagnostics, and ad interaction events—to serve, measure, and prevent fraud on ads. Learn more in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
-    <p>Where required by law (including the EEA, UK, and Switzerland), the App uses Google's User Messaging Platform (UMP) to request consent before serving ads. Eligible users can review or change ad consent choices anytime inside the App under <strong>Miscellaneous &rarr; Ad Privacy Settings</strong>, and all Android users can reset or opt out of personalized ads via Android Settings &rarr; Google &rarr; Ads.</p>
+    <h2>4. Optional Online Song Catalog</h2>
+    <p>
+      If you choose to browse or download songs from the Online Song Server, the app fetches a static <code>songs.txt</code> catalog hosted on public GitHub / jsDelivr CDN servers. Those hosting providers may transiently log standard HTTP request metadata (such as IP address and user agent) for security and delivery purposes.
+    </p>
 
-    <h2>4. In-App Purchases (Google Play Billing &amp; RevenueCat)</h2>
-    <p>Optional paid Pro Pass plans (1 Year and 3 Years) are processed exclusively through Google Play Billing and validated via RevenueCat using anonymous app user identifiers and purchase tokens/receipts to unlock ad-free access and support Restore Purchase. The developer never receives or stores your credit card, debit card, UPI, or bank account details. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat's Privacy Policy</a>.</p>
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Flex Piano Studio is intended for general audiences (13+) and does not knowingly collect personal information from children under 13.
+    </p>
 
-    <h2>5. Optional Public Song Catalog</h2>
-    <p>Core piano playback works offline. If you choose to browse or download built-in public-domain songs, the App fetches a static song catalog (<code>songs.txt</code>) from public CDN/GitHub hosts. Those hosts may transiently log standard HTTP request data (such as IP address) under their own privacy policies.</p>
+    <h2>6. Data Deletion &amp; Contact</h2>
+    <p>
+      Because your songs, recordings, and settings are stored locally on your device, clearing the app's storage or uninstalling Flex Piano Studio permanently deletes all local app data. For privacy questions or requests, email:
+      <a href="mailto:flexpianostudio@gmail.com">flexpianostudio@gmail.com</a>.
+    </p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>Flex Piano Studio is intended for a general audience (ages 13 and older) and does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). If you believe a child has sent personal data via support email, contact us so we can delete it promptly.</p>
-
-    <h2>7. Data Retention &amp; Deletion</h2>
-    <p>Because songs, recordings, and settings are stored locally on your device, clearing the App's storage or uninstalling Flex Piano Studio permanently deletes that data. To request deletion of any support email correspondence, write to <a href="mailto:flexpianostudio@gmail.com">flexpianostudio@gmail.com</a>.</p>
-
-    <h2>8. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
-
-    <h2>9. Contact Us</h2>
-    <p>For privacy questions or requests, email: <a href="mailto:flexpianostudio@gmail.com">flexpianostudio@gmail.com</a>.</p>
+    <div class="footer">
+      <span>&copy; 2026 Flex Piano Studio</span>
+      <a href="terms.html">View Terms &amp; Conditions &rarr;</a>
+    </div>
   </main>
 </body>
 </html>
