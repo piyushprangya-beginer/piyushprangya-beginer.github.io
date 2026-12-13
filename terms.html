@@ -5,41 +5,122 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms and Conditions — Flex Piano Studio</title>
   <style>
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #050811; color: #e2e8f0; line-height: 1.65; padding: 24px 16px; }
-    main { max-width: 760px; margin: 0 auto; background: #0f172a; border: 1px solid #334155; border-radius: 14px; padding: 26px; }
-    h1 { margin-top: 0; color: #00f2fe; font-size: 24px; }
-    h2 { color: #38bdf8; font-size: 16px; margin-top: 22px; }
-    p { color: #cbd5e1; font-size: 14px; }
-    a { color: #00f2fe; }
-    .meta { font-size: 12.5px; color: #94a3b8; margin-bottom: 18px; }
+    :root {
+      --bg: #070b14;
+      --card: #0f172a;
+      --border: #1e293b;
+      --accent: #00f2fe;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 24px 22px;
+    }
+    h1 {
+      font-size: 24px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 16px;
+      color: var(--accent);
+      margin: 20px 0 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Terms and Conditions — Flex Piano Studio</h1>
-    <div class="meta">Effective Date: December 12, 2026 &bull; Package ID: com.flexpianostudio.app &bull; Contact: flexpianostudio@gmail.com</div>
+  <main class="container">
+    <h1>Terms and Conditions</h1>
+    <div class="meta">
+      <strong>App:</strong> Flex Piano Studio &bull;
+      <strong>App ID:</strong> com.flexpianostudio.app &bull;
+      <strong>Effective Date:</strong> December 13, 2026
+    </div>
 
-    <h2>1. Acceptance of Terms</h2>
-    <p>By downloading, installing, or using Flex Piano Studio, you agree to these Terms and Conditions and our <a href="privacy.html">Privacy Policy</a>.</p>
+    <h2>1. Acceptance &amp; License</h2>
+    <p>
+      By downloading, installing, or using <strong>Flex Piano Studio</strong>, you agree to be bound by these Terms and Conditions. We grant you a limited, non-exclusive, non-transferable, revocable license to use the application for personal, non-commercial use on compatible Android devices.
+    </p>
 
-    <h2>2. License</h2>
-    <p>We grant you a personal, limited, non-exclusive, non-transferable, revocable license to use Flex Piano Studio on compatible Android devices. You may not reverse-engineer, redistribute, or exploit the App for unauthorized commercial purposes.</p>
+    <h2>2. Rewarded Ad Unlocks &amp; Pro Pass Plans</h2>
+    <ul>
+      <li><strong>30-Day Rewarded Ad Unlocks:</strong> Optional studio features (such as additional instruments, keyboard themes, key animations, waveforms, and app theme colours) unlocked by watching rewarded video ads remain active locally on your device for <strong>30 days</strong>. Once the 30-day access period expires, those items automatically revert to their default free settings. Clearing app storage, uninstalling the app, or switching devices removes local ad unlocks.</li>
+      <li><strong>Pro Pass Purchases:</strong> Paid <strong>Flex Piano Pro Pass</strong> options include a <strong>1-Year Prepaid Pass</strong> (non-renewing; expires automatically after 12 months) and a <strong>Lifetime Pro Pass</strong> (one-time purchase for permanent access). All purchases are billed, processed, and managed through Google Play Billing and linked to your Google Play account.</li>
+      <li><strong>Upgrades &amp; Refunds:</strong> You may purchase the Lifetime Pro Pass while a 1-Year Prepaid Pass is active; however, upgrading to Lifetime does <strong>not</strong> refund any remaining time on your active 1-Year Pass. All refund requests are governed strictly by Google Play's refund policy.</li>
+    </ul>
 
-    <h2>3. Rewarded Ad Unlocks &amp; Pro Pass Purchases</h2>
-    <p>Optional instruments, themes, key animations, waveforms, and HD exports can be unlocked for 6 months by watching rewarded video ads. Because ad unlock timers are stored locally on your device, clearing app data or uninstalling the App resets local ad unlocks.</p>
-    <p>Paid Pro Pass plans (1 Year Pro Pass / 3 Years Pro Pass) are billed through Google Play Billing and linked to your Google Play account for the active pass period. Payments, renewals (if applicable), and refunds are governed by Google Play's billing and refund policies.</p>
+    <h2>3. User MIDI Files &amp; Recordings</h2>
+    <p>
+      You retain ownership of performances you record inside Flex Piano Studio. You are solely responsible for ensuring that any MIDI files you import into the app or any audio/video recordings you export and share do not infringe the copyrights or rights of any third party.
+    </p>
 
-    <h2>4. User-Imported MIDI Files &amp; Recordings</h2>
-    <p>You retain ownership of your original performances and recordings created in the App. You are solely responsible for ensuring that any MIDI files you import or recordings you publish/share comply with applicable copyright laws.</p>
+    <h2>4. Hardware MIDI &amp; Disclaimer of Warranty</h2>
+    <p>
+      USB-OTG and Bluetooth MIDI keyboard support is provided on an "as is" beta basis and depends on your Android device, OS version, OTG adapter, and keyboard hardware compatibility. Flex Piano Studio is provided "as is" without warranties of any kind, express or implied, including uninterrupted or error-free operation.
+    </p>
 
-    <h2>5. External Hardware MIDI Support</h2>
-    <p>Physical USB-OTG and Bluetooth MIDI keyboard support is offered as a beta feature and depends on your Android device, OTG adapter, and keyboard hardware compatibility.</p>
+    <h2>5. Changes to These Terms</h2>
+    <p>
+      We may update these Terms and Conditions from time to time. Continued use of Flex Piano Studio after updates are posted constitutes acceptance of the revised Terms.
+    </p>
 
-    <h2>6. Disclaimer &amp; Limitation of Liability</h2>
-    <p>Flex Piano Studio is provided "as is" and "as available" without warranties of any kind. To the maximum extent permitted by law, the developer is not liable for indirect, incidental, or consequential damages, including loss of locally stored recordings or MIDI files.</p>
+    <h2>6. Contact</h2>
+    <p>
+      For questions, bug reports, or support inquiries, contact:
+      <a href="mailto:flexpianostudio@gmail.com">flexpianostudio@gmail.com</a>.
+    </p>
 
-    <h2>7. Changes &amp; Contact</h2>
-    <p>We may update these Terms as the App evolves. Continued use after changes take effect constitutes acceptance. Contact: <a href="mailto:flexpianostudio@gmail.com">flexpianostudio@gmail.com</a>.</p>
+    <div class="footer">
+      <span>&copy; 2026 Flex Piano Studio</span>
+      <a href="privacy.html">View Privacy Policy &rarr;</a>
+    </div>
   </main>
 </body>
 </html>
